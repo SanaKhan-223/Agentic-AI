@@ -1,0 +1,7 @@
+backend,input,seconds,valid_json,products,steps,reply,error
+local,"gym earbuds under Rs. 2,000",69.85,Yes,3,0,How about these earbuds? They're perfect for your needs.,
+local,make the second one cheaper,72.59,Yes,3,0,Got it! How about these earbuds instead?,
+local,who won the cricket match ye,18.24,Yes,0,0,I'm not sure about that. You might want to check a sports news app for the latest updates.,
+local,What is SmartCart's return p,18.05,Yes,0,0,Please check the Help page in the SmartCart app for the return policy of opened electronics.,
+local,Compare boAt Airdopes 141 an,57.97,Yes,2,0,Let's compare these two for your gym use. Which one do you prefer?,
+local,office ke liye formal shirt ,54.88,Yes,2,0,How about these formal shirts? They're perfect for your needs.,
